@@ -1,0 +1,16 @@
+2025-08-20 00:04:23,546 | INFO | Model loaded: type=LogisticRegression trained_at=2025-08-19T17:34:43.393352Z
+2025-08-20 00:04:24,863 | INFO | rid=894b1e9a-812c-4132-b4fe-24675dfa9f3f | start | GET /docs
+2025-08-20 00:04:24,864 | INFO | rid=894b1e9a-812c-4132-b4fe-24675dfa9f3f | done  | GET /docs | 200 | 1.75ms
+2025-08-20 00:04:25,435 | INFO | rid=59f7d533-4195-4fec-bdf4-f8cfe15ef8ce | start | GET /openapi.json
+2025-08-20 00:04:25,927 | INFO | rid=59f7d533-4195-4fec-bdf4-f8cfe15ef8ce | done  | GET /openapi.json | 200 | 491.84ms
+2025-08-20 00:04:32,012 | INFO | rid=05c52077-a806-4c06-a017-62b21934b939 | start | GET /
+2025-08-20 00:04:32,024 | INFO | rid=05c52077-a806-4c06-a017-62b21934b939 | done  | GET / | 200 | 12.15ms
+2025-08-20 00:04:32,126 | INFO | rid=79162cae-2359-4ae5-9bbd-829f287b514f | start | GET /favicon.ico
+2025-08-20 00:04:32,138 | INFO | rid=79162cae-2359-4ae5-9bbd-829f287b514f | done  | GET /favicon.ico | 404 | 13.06ms
+2025-08-20 00:04:36,887 | INFO | rid=268114e8-f63c-4d64-ae91-14e0758bde29 | start | GET /demo
+2025-08-20 00:04:36,891 | INFO | rid=268114e8-f63c-4d64-ae91-14e0758bde29 | done  | GET /demo | 200 | 4.17ms
+2025-08-20 00:04:42,924 | INFO | rid=75d51800-2d34-443b-8135-65e8287969dd | start | POST /predict
+2025-08-20 00:04:43,216 | INFO | predict | input={'sepal_length': 5.1, 'sepal_width': 3.5, 'petal_length': 1.4, 'petal_width': 0.2} | pred=setosa | conf=0.9808
+2025-08-20 00:04:43,337 | INFO | rid=75d51800-2d34-443b-8135-65e8287969dd | done  | POST /predict | 200 | 413.07ms
+2025-08-20 00:05:43,579 | INFO | rid=2d254f30-946d-43f1-9135-ed5ab5e08d28 | start | GET /predict
+2025-08-20 00:05:43,581 | INFO | rid=2d254f30-946d-43f1-9135-ed5ab5e08d28 | done  | GET /predict | 405 | 1.85ms
